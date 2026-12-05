@@ -1,0 +1,326 @@
+{
+    "title": "Inercia",
+    "started": "2026-12-04",
+    "date": "04 December 2026",
+    "type": "Shader Jam",
+    "website": "https://2026.inercia.pt/pt/",
+    "flyer": "",
+    "vod": "",
+    "software_used": [
+        {
+            "name": "Bonzomatic",
+            "url": "https://github.com/wrightwriter/Bonzomatic-Compute/releases/tag/v1.0.1",
+            "version": "Wrighter Compute - v1",
+            "purpose": "Graphic"
+        }
+      
+    ],
+    "phases": [
+        {
+            "title": null,
+            "vod": null,
+            "entries": [
+                 {
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "alien",
+                        "demozoo_id": null
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_alien.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_alien.glsl"
+                },{
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "alkama",
+                        "demozoo_id": 1382
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_alkama.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_alkama.glsl"
+                },{
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "AlSilDev",
+                        "demozoo_id": null
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_AlSilDev.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_AlSilDev.glsl"
+                },{
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "artemka",
+                        "demozoo_id": 45761
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_artemka.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_artemka.glsl"
+                },{
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "byt3_m3chanic",
+                        "demozoo_id": null
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_byt3_m3chanic.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_byt3_m3chanic.glsl"
+                },{
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "Covenant",
+                        "demozoo_id": null
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_Covenant.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_Covenant.glsl"
+                },{
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "Edd",
+                        "demozoo_id": null
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_Edd.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_Edd.glsl"
+                },{
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "exca",
+                        "demozoo_id": 35897
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_exca.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_exca.glsl"
+                },{
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "gam0022",
+                        "demozoo_id": 63869
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_gam0022.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_gam0022.glsl"
+                },{
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "hazyalex",
+                        "demozoo_id": null
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_hazyalex.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_hazyalex.glsl"
+                },{
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "ivan_dianov",
+                        "demozoo_id": null
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_ivan_dianov.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_ivan_dianov.glsl"
+                },{
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "JamQue",
+                        "demozoo_id": 9972
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_JamQue.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_JamQue.glsl"
+                },{
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "kostik",
+                        "demozoo_id": null
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_kostik.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_kostik.glsl"
+                },{
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "krafpy",
+                        "demozoo_id": 142045
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_krafpy.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_krafpy.glsl"
+                },{
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "LechugaFeliz",
+                        "demozoo_id": null
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_LechugaFeliz.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_LechugaFeliz.glsl"
+                },{
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "marex",
+                        "demozoo_id": 131937
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_marex.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_marex.glsl"
+                },{
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "mothman",
+                        "demozoo_id": null
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_mothman.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_mothman.glsl"
+                },{
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "mu6k",
+                        "demozoo_id": 14411
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_mu6k.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_mu6k.glsl"
+                },{
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "nusan",
+                        "demozoo_id": 88839
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_nusan.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_nusan.glsl"
+                },{
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "PauloFalcao",
+                        "demozoo_id": 108886
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_PauloFalcao.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_PauloFalcao.glsl"
+                },{
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "provod",
+                        "demozoo_id": 24024
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_provod.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_provod.glsl"
+                },{
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "tixo",
+                        "demozoo_id": null
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_tixo.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_tixo.glsl"
+                },{
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "totetmatt",
+                        "demozoo_id": 121811
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_totetmatt.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_totetmatt.glsl"
+                },{
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "vjpyree",
+                        "demozoo_id": null
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_vjpyree.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_vjpyree.glsl"
+                },{
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "zorgies",
+                        "demozoo_id": null
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_zorgies.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_zorgies.glsl"
+                },{
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "z0rgies",
+                        "demozoo_id": null
+                    },
+                    "shadertoy_url": null,
+                    "preview_image": "2026_12_04_shader_jam_inercia/grabber_inercia2026_z0rgies.jpg",
+                    "source_file": "/shader_file_sources/2026_12_04_shader_jam_inercia/grabber_inercia2026_z0rgies.glsl"
+                }
+            ],
+            "staffs": [
+                 {
+                    "handle": {
+                        "name": "Stormcaller",
+                        "demozoo_id": 118528
+                    },
+                    "job": "DJ"
+                }
+            ]
+        }
+    ],
+    "staffs": [
+       
+    ],
+    "demozoo_party_id": 5659
+}
