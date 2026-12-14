@@ -1,0 +1,111 @@
+{
+    "title": "Monday Night Bytes",
+    "started": "2026-12-14",
+    "date": "14 December 2026",
+    "type": "Shaderbyte",
+    "website": "",
+    "flyer": "",
+    "vod": "https://scenesat.com/video-recordings/Ggx7Vv",
+    "software_used": [
+        {
+            "name": "TIC-80",
+            "url": "https://github.com/nesbox/TIC-80/releases/tag/v1.4.1",
+            "version": "v1.4.1",
+            "purpose": "Graphic"
+        },
+        {
+            "name": "Bonzomatic",
+            "url": "https://github.com/wrightwriter/Bonzomatic-Compute/releases/tag/v1.0.1",
+            "version": "Wrighter Compute - v1",
+            "purpose": "Graphic"
+        }
+    ],
+    "phases": [
+        {
+            "title": null,
+            "vod": null,
+            "keyword": null,
+            "entries": [
+                {
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "finkel",
+                        "demozoo_id": 157852
+                    },
+                    "shadertoy_url": null,
+                    "poshbrolly_url": null,
+                    "preview_image": "2026_12_14_shaderbyte_monday_night_bytes/finkel.png",
+                    "source_file": "/shader_file_sources/2026_12_14_shaderbyte_monday_night_bytes/finkel.txt",
+                    "tic80_cart_id": null,
+                    "vod": null
+                },
+                {
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "jtruk",
+                        "demozoo_id": 135705
+                    },
+                    "shadertoy_url": null,
+                    "poshbrolly_url": null,
+                    "preview_image": "2026_12_14_shaderbyte_monday_night_bytes/jtruk.png",
+                    "source_file": "/shader_file_sources/2026_12_14_shaderbyte_monday_night_bytes/jtruk.lua",
+                    "tic80_cart_id": null,
+                    "vod": null
+                },
+                {
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "M3RL0CKSH0LM3S",
+                        "demozoo_id": 154186
+                    },
+                    "shadertoy_url": null,
+                    "poshbrolly_url": null,
+                    "preview_image": "2026_12_14_shaderbyte_monday_night_bytes/m3rl0cksh0lm3s.png",
+                    "source_file": "/shader_file_sources/2026_12_14_shaderbyte_monday_night_bytes/m3rl0cksh0lm3s.lua",
+                    "tic80_cart_id": null,
+                    "vod": null
+                },
+                {
+                    "id": null,
+                    "rank": null,
+                    "points": null,
+                    "handle": {
+                        "name": "totetmatt",
+                        "demozoo_id": 121811
+                    },
+                    "shadertoy_url": null,
+                    "poshbrolly_url": null,
+                    "preview_image": null,
+                    "source_file": "/shader_file_sources/2026_12_14_shaderbyte_monday_night_bytes/totetmatt.glsl",
+                    "tic80_cart_id": null,
+                    "vod": null
+                }
+            ],
+            "staffs": [
+                {
+                    "handle": {
+                        "name": "Stormcaller",
+                        "demozoo_id": 118528
+                    },
+                    "job": "DJ"
+                }
+            ]
+        }
+    ],
+    "staffs": [
+        {
+            "handle": {
+                "name": "aldroid",
+                "demozoo_id": 63755
+            },
+            "job": "Organizer"
+        }
+    ],
+    "demozoo_party_id": "LCDZFFCM"
+}
