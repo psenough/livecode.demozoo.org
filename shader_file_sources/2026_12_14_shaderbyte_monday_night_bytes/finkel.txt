@@ -1,0 +1,206 @@
+// script:  js
+
+W=240
+H=136
+MW=W/2
+MH=H/2
+m=Math
+tau=m.PI*2
+sin=m.sin
+cos=m.cos
+max=m.max
+min=m.min
+pow=m.pow
+rnd=m.random
+
+function lin(x,x0,x1,y0,y1){
+ let t=(x-x0)/(x1-x0)
+ return y0+t*(y1-y0)
+}
+
+class P{
+ constructor(ix){
+  this.ix=ix
+  this.dir=1
+  this.r=rnd()
+ }
+
+ trl(xy,ox,oy){
+  return [xy[0]+ox,xy[1]+oy]
+ }
+
+ rot(xy,th){
+  let x=xy[0]
+  let y=xy[1]
+  return [
+   x*cos(th)-y*sin(th),
+   x*sin(th)+y*cos(th)
+  ]
+ }
+
+ ease(){
+  let x=(st-3)/5
+  return 1/(1+x*x)
+ }
+
+ trf(xy){
+  let b=cos(st/3)*pow(0.9,st)
+  let r=lin(this.ix,0,N-1,30,H-20-b*20)
+  let th=tau/10*this.ease()*(this.ix+1)/N*this.dir
+  xy=this.rot(xy,th/2)
+  xy=this.trl(xy,0,-r)
+  xy=this.rot(xy,th)
+  xy=this.trl(xy,MW,H)
+  return xy
+ }
+
+ bauble(){
+  let h=lin(this.ix,0,N-1,30,15)
+  let w=lin(this.ix,0,N-1,50,10)
+  let x=w*(this.r-0.5)
+  let xy=[x,h/2]
+  return this.trf(xy)
+ }
+
+ coords(){
+  if (strike){
+   this.dir*=-1
+  }
+  let w=lin(this.ix,0,N-1,50,10)
+  let h=lin(this.ix,0,N-1,30,15)
+  let a=[0,-h/2]
+  let b=[w,h/2]
+  let c=[-w,h/2]
+  return [
+   ...this.trf(a),
+   ...this.trf(b),
+   ...this.trf(c),
+  ]
+ }
+}
+
+N=8
+ps=[]
+for(var i=0;i<N;i++){
+ ps.push(new P(i))
+}
+
+strike=false
+st=0
+fr=0
+
+mile=0
+mxle=1
+deb=0
+
+function TIC(){
+ make_pal()
+ vbank(1)
+ for(var i=0;i<H;i++){
+  line(0,i,W,i,lin(i,0,H,4,16))
+ }
+ vbank(0)
+ le=fftr(5,8)/1024*1.5
+ mile+=0.01
+ mile=min(le,mile)
+ if(le>mxle&&deb<=0){
+  strike=true
+  st=0
+  deb=5
+ }
+ deb--
+ spacing=0.5
+ mxle-=mxle>mile+spacing&&!strike?0.03:0
+ mxle=max(mxle,le,mile+spacing)
+
+ cls(0)
+ rect(MW-10,MH+50,20,100,1)
+ cx=0
+ cy=0
+ ps.forEach((p,i)=>{
+  let coords=p.coords()
+  cx=coords[0]
+  cy=coords[1]
+  ttri(...coords,
+  ...[0,H],
+  ...[0,0],
+  ...[0,0],
+  2)
+  let b=p.bauble()
+  circ(...b,2,3)
+  pix(b[0]+1,b[1]-1,2)
+ })
+ for(var i=0;i<5;i++){
+  let r=5
+  let th=tau/5*i
+  line(cx,cy,cx+r*sin(th),cy-r*cos(th),2)
+ }
+ vbank(1)
+ cls(0)
+ pix(10,0,12)
+ pix(10*le,1,12)
+ pix(10*mile,2,4)
+ pix(10*mxle,2,4)
+ //for(var i=0;i<W;i++){
+  //let f=fftr(i)/1024*30
+  //c=i>=5&&i<=8?8:12
+  //line(i,3,i,f+3,c)
+ //}
+
+
+ vbank(0)
+ fr++
+ strike=false
+ st++
+}
+
+function make_pal(){
+ for(var i=0;i<16;i++){
+  cs=[0,0,0]
+  if(i==0){
+   cs=[0,0,0]
+  }
+  else if(i==1){
+   cs=[100,40,0]
+  }
+  else if(i==2){
+   cs=[220,200,0]
+  }
+ else if(i==3){
+   cs=[220,0,0]
+  }
+   else{
+   cs=[
+    lin(i,4,15,40,0),
+    lin(i,4,15,130,60),
+    lin(i,4,15,0,70),
+   ]
+  }
+  for(var j=0;j<3;j++){
+   poke(0x3fc0+i*3+j,cs[j])
+  }
+ }
+}
+
+function BDR(i){
+ let hr=100
+ cs=[0,0,0]
+ if(i<hr){
+  cs=[
+   lin(i,0,hr,0,10),
+   lin(i,0,hr,0,10),
+   lin(i,0,hr,80,30),
+  ]
+ }
+ else{
+  cs=[
+   lin(i,hr,140,10,100),
+   lin(i,hr,140,0,100),
+   lin(i,hr,140,40,80),
+  ]
+ }
+
+ for(var j=0;j<3;j++){
+  poke(0x3fc0+j,cs[j])
+ }
+}
